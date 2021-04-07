@@ -55,5 +55,5 @@ You can change you Game folders anytime you want.
 
 ## Where can i set the colors for my Panels?
 hit Menu\XML Color Profiler, that tool will let you do what you want.
-Read more about it at the [XML Color Profiler](XML Color Profiler) page.
+Read more about it at the [[XML Color Profiler]] page.
 
