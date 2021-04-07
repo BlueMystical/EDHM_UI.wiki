@@ -27,3 +27,19 @@ The first time the App runs, it will ask you for the Elite Dangerous Game Folder
 * If the mod is not found, the App will install it for you.
 * If an older version of the mod is found, the app will update it for you.
 
+Now you just choose your favorite colors and hit that big orange button labeled "Apply Theme" and go play.
+
+## What is a Theme Preset?
+A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDHM comes with 6 Presets, you can load any of them or use them as base to create your own theme.
+
+## How do i make my own Theme?
+1. Load any Preset you want.
+2. Do all changes you want to it.
+3. Hit the "New Preset" button, give it a Name and a Key Binding.
+4 Go play.
+5. If you want to make further tweaks to your theme, load it, change it, and hit again the "New Preset" button, give it the same name as before and your changes will overwrite the old ones.
+
+All Preset Themes are Saved and Loaded from the "elite-dangerous-64\EDHM-ini\**DemoProfiles\**" folder.
+* If you download a Preset, save it in that folder and the App will just load it.
+* If you want to Share your Preset, take it form that folder, zip it and upload it.
+
