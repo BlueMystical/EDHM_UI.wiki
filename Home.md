@@ -39,7 +39,7 @@ A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDH
 1. Load any Preset you want.
 2. Do all changes you want to it.
 3. Hit the "New Preset" button, give it a Name and a Key Binding.
-4 Go play.
+4. Go play.
 5. If you want to make further tweaks to your theme, load it, change it, and hit again the "New Preset" button, give it the same name as before and your changes will overwrite the old ones.
 
 All Preset Themes are Saved and Loaded from the "elite-dangerous-64\EDHM-ini\DemoProfiles\" folder.
