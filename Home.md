@@ -7,7 +7,7 @@
 ### Has a Preview feature that allow you to see in a WYSIWYG way your changes, preview is in Ultra HD.
 -------------------------------------------------------------------------------------------------------
 Mod Autor: [psychicEgg](https://github.com/psychicEgg/EDHM)
-UI Autor: BlueMystical
+UI Autor: [BlueMystical](https://github.com/BlueMystical)
 
 ## Requirements
 * Microsoft .NET Framework 4.52 or superior. If you are on Windows 10 then you may already have it, otherwise get it from here: https://www.microsoft.com/en-us/download/details.aspx?id=30653
@@ -57,3 +57,4 @@ You can change you Game folders anytime you want.
 hit Menu\XML Color Profiler, that tool will let you do what you want.
 Read more about it at the [[XML Color Profiler]] page.
 
+Enjoy.
