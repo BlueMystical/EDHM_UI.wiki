@@ -13,5 +13,5 @@ The settings to let you do this are saved in one file "XML-Profile.ini", the UI 
 You can take XML colors from [No2o List](https://forums.frontier.co.uk/threads/no2o-the-definitive-list-of-1-7-2-2-compatible-hud-colour-color-configs-please-add-yours.259311/)
 
 * When you hit "Save and Exit" the changes will NOT impact the game directly, you have to hit the "Apply Theme" button to do so.
-* Any changes you had made here will be carried when you create a new Theme Preset.
+* Any changes you had made here will be carried into any new Theme preset you make.
 * When you load an Existing Theme Preset, a new set of configurations will be loaded, be aware of saving your changes before switching Presets.
