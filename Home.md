@@ -19,15 +19,18 @@ UI Autor: BlueMystical
 
 ## First Run
 The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be (or is) installed, this location depends on what version of ED you have installed: <br>
-<p>`The default Steam location is: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\**elite-dangerous-64 ** `<br>
-`The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\**elite-dangerous-64  **`<br>
-`The default Frontier locations: C:\Program Files (x86)\Frontier\Products\**elite-dangerous-64**\ `<br>
-`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\**elite-dangerous-64**\ `</p>
+<p>`The default Steam location is: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64 `<br>
+`The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\elite-dangerous-64`<br>
+`The default Frontier locations: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\ `<br>
+`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\elite-dangerous-64\ `</p>
 
 * If the mod is not found, the App will install it for you.
 * If an older version of the mod is found, the app will update it for you.
 
 Now you just choose your favorite colors and hit that big orange button labeled "Apply Theme" and go play.
+
+## Can i use this app to make the mod remember my colors and not having to cycle thru them every time?
+That, my friend, was the original goal of this app, so YES you can!
 
 ## What is a Theme Preset?
 A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDHM comes with 6 Presets, you can load any of them or use them as base to create your own theme.
@@ -39,7 +42,16 @@ A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDH
 4 Go play.
 5. If you want to make further tweaks to your theme, load it, change it, and hit again the "New Preset" button, give it the same name as before and your changes will overwrite the old ones.
 
-All Preset Themes are Saved and Loaded from the "elite-dangerous-64\EDHM-ini\**DemoProfiles\**" folder.
+All Preset Themes are Saved and Loaded from the "elite-dangerous-64\EDHM-ini\DemoProfiles\" folder.
 * If you download a Preset, save it in that folder and the App will just load it.
 * If you want to Share your Preset, take it form that folder, zip it and upload it.
 
+## Can i use this app to handle more than one Game installations?
+Of course you can, UI app can handle up to 3 Game Installations, but only one can be active at the time.
+The active installation will be the one where all you changes will be applied to.
+
+"Menu\MOD\Set Game Path" will take you to were you can handle your game installations.
+You can change you Game folders anytime you want.
+
+## Where can i set the colors for my Panels?
+hit Menu\XML Color Profiler, that tool will let you do what you want.
