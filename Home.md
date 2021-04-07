@@ -19,10 +19,11 @@ UI Autor: BlueMystical
 
 ## First Run
 The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be (or is) installed, this location depends on what version of ED you have installed: <br>
-`The default Steam location is: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\**elite-dangerous-64 ** `
-`The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\**elite-dangerous-64  **`
-`The default Frontier locations: C:\Program Files (x86)\Frontier\Products\**elite-dangerous-64**\ `
-`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\**elite-dangerous-64**\ `
+<p>`The default Steam location is: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\**elite-dangerous-64 ** `<br>
+`The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\**elite-dangerous-64  **`<br>
+`The default Frontier locations: C:\Program Files (x86)\Frontier\Products\**elite-dangerous-64**\ `<br>
+`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\**elite-dangerous-64**\ `</p>
+
 * If the mod is not found, the App will install it for you.
 * If an older version of the mod is found, the app will update it for you.
 
