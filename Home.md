@@ -1,12 +1,13 @@
 # Welcome to the EDHM_UI wiki!
 
-This is the User Interface for the Elite Dangerous Mod EDHM.
+### This is the User Interface for the Elite Dangerous Mod EDHM.
 
 The App allows the user to Change almost all of the Mod's options using a graphical interface so you don't have to mess directly with the files.
 This App comes packed with the latest Mod version available so it can be used by new users to install both the Mod and its UI.
 Has a Preview feature that allow you to see in a WYSIWYG way your changes, preview is in Ultra HD.
 -------------------------------------------------------------------------------------------------------
 Mod Autor: [psychicEgg](https://github.com/psychicEgg/EDHM)
+
 UI Autor: BlueMystical
 
 # Requirements
