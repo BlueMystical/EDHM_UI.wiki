@@ -9,6 +9,8 @@
 Mod Autor: [psychicEgg](https://github.com/psychicEgg/EDHM)
 UI Autor: [BlueMystical](https://github.com/BlueMystical)
 
+<a href="#" target="_blank"><img src="https://i.ibb.co/K0c9wW6/EDHM-UI-Preview.png" alt="EDHM" border="0"></a>
+
 ## Requirements
 * Microsoft .NET Framework 4.52 or superior. If you are on Windows 10 then you may already have it, otherwise get it from here: https://www.microsoft.com/en-us/download/details.aspx?id=30653
 
