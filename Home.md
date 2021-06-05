@@ -13,9 +13,10 @@ UI Autor: [BlueMystical](https://github.com/BlueMystical)
 * Microsoft .NET Framework 4.52 or superior. If you are on Windows 10 then you may already have it, otherwise get it from here: https://www.microsoft.com/en-us/download/details.aspx?id=30653
 
 ## How to Install the UI App
-1. Download the latest version from [Releases](https://github.com/BlueMystical/EDHM_UI/releases)
-2. Run the Installer and complete the steps, App can be installed Anywhere.
+1. Download the [Latest Release](https://github.com/BlueMystical/EDHM_UI/releases/latest)
+2. Run the Installer and complete the steps, App can be installed Anywhere, but the Default path will avoid Write permission issues. 
 3. After the installer is complete, a new Shortcut Icon will be on your Desktop, double click on it to run the App.
+4. If you did not installed in the default path, then you may need to run it as Administrator.
 
 ## First Run
 The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be (or is) installed, this location depends on what version of ED you have installed: <br>
