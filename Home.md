@@ -35,6 +35,7 @@ That, my friend, was the original goal of this app, so YES you can!
 
 ## What is a Theme Preset?
 A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDHM comes with 6 Presets, you can load any of them or use them as base to create your own theme.
+You can Download new Themes shared by the community from here:  https://discord.com/channels/773552741632180224/829586218223665163
 
 ## How do i make my own Theme?
 1. Load any Preset you want.
