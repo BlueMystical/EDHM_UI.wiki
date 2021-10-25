@@ -4,7 +4,6 @@
 
 ### The App allows the user to Change almost all of the Mod's options using a graphical interface so you don't have to mess directly with the files.
 ### This App comes packed with the latest Mod version available so it can be used by new users to install both the Mod and its UI.
-### Has a Preview feature that allow you to see in a WYSIWYG way your changes, preview is in Ultra HD.
 -------------------------------------------------------------------------------------------------------
 Mod Autor: [psychicEgg](https://github.com/psychicEgg/EDHM)
 UI Autor: [BlueMystical](https://github.com/BlueMystical)
@@ -21,12 +20,14 @@ UI Autor: [BlueMystical](https://github.com/BlueMystical)
 4. If you did not installed in the default path, then you may need to run it as Administrator.
 
 ## First Run
-The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be (or is) installed, this location depends on what version of ED you have installed: <br>
-<p>`The default Steam location is: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64 `<br>
-`The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\elite-dangerous-64`<br>
-`The default Frontier locations: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\ `<br>
-`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\elite-dangerous-64\ `</p>
-
+<p>The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be installed, this location depends on what version of ED you have installed: <br>
+The default Steam location is:<br>
+`C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64\`  for Horizons.<br>
+or for Odyssey it’s `..\ elite-dangerous-odyssey-64\` or `..\FORC-FDEV-DO-1000\`<br><br>
+The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\elitedangerous-64 <br><br>
+The default Frontier location: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\ <br>
+`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\elite-dangerous-64\ <br>
+<br></p>
 * If the mod is not found, the App will install it for you.
 * If an older version of the mod is found, the app will update it for you.
 
