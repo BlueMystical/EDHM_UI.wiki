@@ -21,13 +21,24 @@ UI Autor: [BlueMystical](https://github.com/BlueMystical)
 
 ## First Run
 <p>The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be installed, this location depends on what version of ED you have installed: <br>
-The default Steam location is:<br>
-`C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64\`  for Horizons.<br>
-or for Odyssey it’s `..\ elite-dangerous-odyssey-64\` or `..\FORC-FDEV-DO-1000\`<br><br>
-The default Epic location: C:\Program Files\Epic Games\EliteDangerous\Products\elitedangerous-64 <br><br>
-The default Frontier location: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\ <br>
-`or C:\Users\%username%\AppData\Local\Frontier_Developments\Products\elite-dangerous-64\ <br>
+<br>
+STEAM:<br>
+--------------------------------------------------<br>
+Horizons: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64\<br>
+Odissey:  C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-odyssey-64\<br>
+Odissey:  C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\FORC-FDEV-DO-1000\<br>
+<br>
+EPIC GAMES:<br>
+--------------------------------------------------<br>
+Horizons: C:\Program Files\Epic Games\EliteDangerous\Products\elitedangerous-64\<br>
+Odissey:  C:\Program Files\Epic Games\EliteDangerous\Products\elite-dangerous-odyssey-64\<br>
+<br>
+FRONTIER:<br>
+--------------------------------------------------<br>
+Horizons: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\<br>
+Odissey:  C:\Program Files (x86)\Frontier\Products\elite-dangerous-odyssey-64\<br>
 <br></p>
+
 * If the mod is not found, the App will install it for you.
 * If an older version of the mod is found, the app will update it for you.
 
