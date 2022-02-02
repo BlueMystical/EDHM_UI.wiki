@@ -1,77 +1,71 @@
-# Welcome to the EDHM_UI wiki!
+# Welcome to EDHM_UI
 
-### This is the User Interface for the [Elite Dangerous Hud Mod (EDHM)]( https://github.com/psychicEgg/EDHM).
+[![License: GPL-3.0+](https://img.shields.io/badge/license-GPL--3.0%2B-blue.svg)](https://raw.githubusercontent.com/BlueMystical/EDHM_UI/main/license.txt)
+[![Latest Release](https://img.shields.io/github/v/release/BlueMystical/EDHM_UI)](https://github.com/BlueMystical/EDHM_UI/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlueMystical/EDHM_UI/latest/total)](https://github.com/BlueMystical/EDHM_UI/releases)
+[![Issues](https://img.shields.io/github/issues/BlueMystical/EDHM_UI)](https://github.com/BlueMystical/EDHM_UI/issues)
+[![Discord](https://img.shields.io/discord/773552741632180224?color=899AF9)](https://discord.gg/ZaRt6bCXvj)
 
-### The App allows the user to Change almost all of the Mod's options using a graphical interface so you don't have to mess directly with the files.
-### This App comes packed with the latest Mod version available so it can be used by new users to install both the Mod and its UI.
--------------------------------------------------------------------------------------------------------
-Mod Autor: [psychicEgg](https://github.com/psychicEgg/EDHM)
-UI Autor: [BlueMystical](https://github.com/BlueMystical)
+EDHM_UI is the user interface for the [Elite Dangerous HUD Mod (EDHM) by psychicEgg](https://github.com/psychicEgg/EDHM).
+It allows the user to change EDHM options through a simple interface,
+preventing the need to edit config files directly.
 
-<a href="#" target="_blank"><img src="https://i.ibb.co/K0c9wW6/EDHM-UI-Preview.png" alt="EDHM" border="0"></a>
+**EDHM_UI comes bundled with the latest version of EDHM - no need to install it
+separately!**
+
+***
+
+## Credits
+
+* The EDHM mod is written and maintained by [psychicEgg](https://github.com/psychicEgg/EDHM).
+* EDHM_UI is written and maintained by [BlueMystical](https://github.com/BlueMystical/EDHM_UI/).
+
+***
 
 ## Requirements
-* Microsoft .NET Framework 4.52 or superior. If you are on Windows 10 then you may already have it, otherwise get it from here: https://www.microsoft.com/en-us/download/details.aspx?id=30653
 
-## How to Install the UI App
-1. Download the [Latest Release](https://github.com/BlueMystical/EDHM_UI/releases/latest)
-2. Run the Installer and complete the steps, App can be installed Anywhere, but the Default path will avoid Write permission issues. 
-3. After the installer is complete, a new Shortcut Icon will be on your Desktop, double click on it to run the App.
-4. If you did not installed in the default path, then you may need to run it as Administrator.
+EDHM_UI requires Microsoft .NET Framework version 4.52 or newer. If you are on
+Windows 10, you may already have it. If you don't have it installed yet, you
+can get it [here](https://dotnet.microsoft.com/download/dotnet-framework/net452).
 
-## First Run
-<p>The first time the App runs, it will ask you for the Elite Dangerous Game Folder, this is where the EDHM Mod will be installed, this location depends on what version of ED you have installed: <br>
-<br>
-STEAM:<br>
---------------------------------------------------<br>
-Horizons: C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64\<br>
-Odissey:  C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-odyssey-64\<br>
-Odissey:  C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\FORC-FDEV-DO-1000\<br>
-<br>
-EPIC GAMES:<br>
---------------------------------------------------<br>
-Horizons: C:\Program Files\Epic Games\EliteDangerous\Products\elitedangerous-64\<br>
-Odissey:  C:\Program Files\Epic Games\EliteDangerous\Products\elite-dangerous-odyssey-64\<br>
-<br>
-FRONTIER:<br>
---------------------------------------------------<br>
-Horizons: C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\<br>
-Odissey:  C:\Program Files (x86)\Frontier\Products\elite-dangerous-odyssey-64\<br>
-<br></p>
+## Installation
 
-* If the mod is not found, the App will install it for you.
-* If an older version of the mod is found, the app will update it for you.
+* Download the latest `EDHM_UI_Setup.msi` file from the [releases page](https://github.com/BlueMystical/EDHM_UI/releases/latest).
+* Run the installer and follow the on-screen prompts.
+* Double-click on the EDHM_UI desktop icon.
+* Profit!
 
-Now you just choose your favorite colors and hit that big orange button labeled "Apply Theme" and go play.
+## First-Run Setup
 
-## Can i use this app to make the mod remember my colors and not having to cycle thru them every time?
-That, my friend, was the original goal of this app, so YES you can!
+The first time EDHM_UI runs, it will prompt you for the Elite Dangerous game
+folder. This determines where the EDHM core mod will be installed. The location
+varies depending on which version of ED you have installed. The following
+indicate the default locations used by ED for various services.
 
-## What is a Theme Preset?
-A theme Preset or 'Profile' is a pre-made set of color choices for your HUD, EDHM comes with 6 Presets, you can load any of them or use them as base to create your own theme.
-You can Download new Themes shared by the community from [Here](https://discord.com/channels/773552741632180224/829586218223665163).  
-If you haven't yet joined our Discord, you can do it now [Here](https://discord.gg/tQzPuFEN).
+### Steam
 
-## How do i make my own Theme?
-1. Load any Preset you want.
-2. Do all changes you want to it.
-3. Hit the "New Preset" button, give it a Name and a Key Binding.
-4. Go play.
-5. If you want to make further tweaks to your theme, load it, change it, and hit again the "New Preset" button, give it the same name as before and your changes will overwrite the old ones.
+<!-- markdownlint-disable MD013 -->
+| Version  | Install Path                                                                                         |
+|----------|:-----------------------------------------------------------------------------------------------------|
+| Horizons | `C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-64\`         |
+| Odyssey  | `C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-odyssey-64\` |
+| Odyssey  | `C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products\FORC-FDEV-DO-1000\`          |
+<!-- markdownlint-enable MD013 -->
 
-All Preset Themes are Saved and Loaded from the "elite-dangerous-64\EDHM-ini\DemoProfiles\" folder.
-* If you download a Preset, save it in that folder and the App will just load it.
-* If you want to Share your Preset, take it form that folder, zip it and upload it.
+### Epic Games
 
-## Can i use this app to handle more than one Game installations?
-Of course you can, UI app can handle up to 3 Game Installations, but only one can be active at the time.
-The active installation will be the one where all you changes will be applied to.
+<!-- markdownlint-disable MD013 -->
+| Version  | Install Path                                                                                         |
+|----------|:-----------------------------------------------------------------------------------------------------|
+| Horizons | `C:\Program Files\Epic Games\EliteDangerous\Products\elitedangerous-64\`                             |
+| Odyssey  | `C:\Program Files\Epic Games\EliteDangerous\Products\elite-dangerous-odyssey-64\`                    |
+<!-- markdownlint-enable MD013 -->
 
-"Menu\MOD\Set Game Path" will take you to were you can handle your game installations.
-You can change you Game folders anytime you want.
+### Frontier
 
-## Where can i set the colors for my Panels?
-hit Menu\XML Color Profiler, that tool will let you do what you want.
-Read more about it at the [[XML Color Profiler]] page.
-
-Enjoy.
+<!-- markdownlint-disable MD013 -->
+| Version  | Install Path                                                                                         |
+|----------|:-----------------------------------------------------------------------------------------------------|
+| Horizons | `C:\Program Files (x86)\Frontier\Products\elite-dangerous-64\`                                       |
+| Odyssey  | `C:\Program Files (x86)\Frontier\Products\elite-dangerous-odyssey-64\`                               |
+<!-- markdownlint-enable MD013 -->
