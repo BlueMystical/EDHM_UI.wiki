@@ -37,12 +37,12 @@ down its matrix.
 The dominant color of the ED HUD is (obviously) orange. The RGB values for true
 orange are full-strength red and half-strength green, or `RGB(1, 0.5, 0)`.
 
-![Orange](https://via.placeholder.com/50/FF8000/FFFFFF?text=%20)
+<img width="403" height="182" alt="image" src="https://github.com/user-attachments/assets/7004bd9f-0852-4176-a9ea-c07346097580" />
 
 While the actual value varies depending on which element you look at, the
 official Elite orange is actually `RGB(1, 0.4352, 0)`.
 
-![Elite Orange](https://via.placeholder.com/50/FF6F00/FFFFFF?text=%20)
+<img width="403" height="182" alt="image" src="https://github.com/user-attachments/assets/21ec5135-4706-48bf-a16b-9493fd190ae2" />
 
 As you can see, red is the dominant color channel, since it is the dominant
 color in orange. Now, let's take a look at the XML matrix.
